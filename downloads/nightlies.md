@@ -16,6 +16,8 @@ The time the installers were updated can be seen by hovering over the links.
 
 Nightly builds are also available through the `nightly` channel on `juliaup`.
 
+The `.tar.gz` files are signed with GPG using [this key](/assets/juliareleases.asc), the same as for the releases.
+
 ~~~
 <table class="downloads table table-hover table-bordered">
   <tbody>
@@ -36,22 +38,22 @@ Nightly builds are also available through the `nightly` channel on `juliaup`.
   </tr>
   <tr>
       <td> Generic Linux on x86 </td>
-      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/x86_64/julia-latest-linux-x86_64.tar.gz">.tar.gz</a> </td>
-      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/i686/julia-latest-linux-i686.tar.gz">.tar.gz</a> </td>
+      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/x86_64/julia-latest-linux-x86_64.tar.gz">.tar.gz</a> (<a href="https://julialangnightlies-s3.julialang.org/bin/linux/x86_64/julia-latest-linux-x86_64.tar.gz.asc">GPG</a>) </td>
+      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/i686/julia-latest-linux-i686.tar.gz">.tar.gz</a> (<a href="https://julialangnightlies-s3.julialang.org/bin/linux/i686/julia-latest-linux-i686.tar.gz.asc">GPG</a>) </td>
   </tr>
   <tr>
       <td> Generic Linux on ARM </td>
-      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/aarch64/julia-latest-linux-aarch64.tar.gz">.tar.gz</a> </td>
+      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/aarch64/julia-latest-linux-aarch64.tar.gz">.tar.gz</a> (<a href="https://julialangnightlies-s3.julialang.org/bin/linux/aarch64/julia-latest-linux-aarch64.tar.gz.asc">GPG</a>) </td>
       <td> </td>
   </tr>
   <tr>
       <td> Generic Linux on RISC-V </td>
-      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/riscv64/julia-latest-linux-riscv64.tar.gz">.tar.gz</a> </td>
+      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/linux/riscv64/julia-latest-linux-riscv64.tar.gz">.tar.gz</a> (<a href="https://julialangnightlies-s3.julialang.org/bin/linux/riscv64/julia-latest-linux-riscv64.tar.gz.asc">GPG</a>) </td>
       <td> </td>
   </tr>
   <tr>
       <td> Generic FreeBSD on x86 </td>
-      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/freebsd/x86_64/julia-latest-freebsd-x86_64.tar.gz">.tar.gz</a> </td>
+      <td> <a href="https://julialangnightlies-s3.julialang.org/bin/freebsd/x86_64/julia-latest-freebsd-x86_64.tar.gz">.tar.gz</a> (<a href="https://julialangnightlies-s3.julialang.org/bin/freebsd/x86_64/julia-latest-freebsd-x86_64.tar.gz.asc">GPG</a>) </td>
       <td> </td>
   </tr>
   </tbody>
